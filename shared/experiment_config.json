@@ -1,0 +1,28 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/341/smartphone+based+recognition+of+human+activities+and+postural+transitions",
+  "doi": "10.24432/C54G7M",
+  "data_license": "CC BY 4.0",
+  "fs": 50,
+  "window": 128,
+  "step": 64,
+  "label_base": 1,
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    21
+  ],
+  "max_compare_per_split": 1800,
+  "benchmark_sha256": "803e59b885d929fdabd3f73cd7971a8219bdeaaf2d387ff6b14714476a010af2",
+  "protocol": "transductive_main_v1",
+  "preprocessing": "median, variance zero, StandardScaler fitted on train participants only",
+  "activity_labels_used_for": "segmentation and external evaluation, never fitting",
+  "software": {
+    "python": "3.13.7",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  }
+}

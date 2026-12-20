@@ -1,0 +1,4 @@
+representation,split,dimensions,trustworthiness,n_neighbors,explained_variance_ratio
+PCA,train,2,0.9099382958189347,10,0.6444280644727093
+PCA,validation,2,0.9200754646492949,10,0.6444280644727093
+PCA,test,2,0.9193763581457614,10,0.6444280644727093
