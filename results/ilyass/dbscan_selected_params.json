@@ -1,0 +1,18 @@
+{
+  "Original": {
+    "eps": 4.103899,
+    "min_samples": 20
+  },
+  "PCA": {
+    "eps": 1.589894,
+    "min_samples": 10
+  },
+  "TSNE": {
+    "eps": 2.439807,
+    "min_samples": 20
+  },
+  "UMAP": {
+    "eps": 0.520715,
+    "min_samples": 20
+  }
+}

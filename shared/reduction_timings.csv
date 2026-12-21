@@ -1,0 +1,7 @@
+representation,split,reduction_time_s,reduction_time_s_std,protocol
+TSNE,train,9.017465718999938,0.0620613619789593,"fit_transform par split, moyenne sur 5 seeds"
+TSNE,validation,7.878778902799968,0.0833354662894866,"fit_transform par split, moyenne sur 5 seeds"
+TSNE,test,8.24674978560006,0.1054634457509111,"fit_transform par split, moyenne sur 5 seeds"
+UMAP,train,6.2005065473998915,0.03261833757666558,"fit_transform par split, moyenne sur 5 seeds"
+UMAP,validation,6.234841933199823,0.04280506972914278,"fit_transform par split, moyenne sur 5 seeds"
+UMAP,test,6.234420858000158,0.06250520224007489,"fit_transform par split, moyenne sur 5 seeds"

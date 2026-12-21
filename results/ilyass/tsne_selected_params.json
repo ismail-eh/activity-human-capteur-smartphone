@@ -1,0 +1,6 @@
+{
+  "n_components": 2,
+  "perplexity": 50,
+  "learning_rate": "auto",
+  "init": "pca"
+}
